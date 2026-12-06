@@ -1,15 +1,15 @@
 payload:
   - DOMAIN-SUFFIX,*.tokenplus.app
-  - DOMAIN-SUFFIX,DSCloud.biz
-  - DOMAIN-SUFFIX,DSCloud.me
-  - DOMAIN-SUFFIX,DSCloud.mobi
-  - DOMAIN-SUFFIX,DSmyNAS.com
-  - DOMAIN-SUFFIX,DSmyNAS.net
-  - DOMAIN-SUFFIX,DSmyNAS.org
-  - DOMAIN-SUFFIX,DiskStation.me
-  - DOMAIN-SUFFIX,FamilyDS.com
-  - DOMAIN-SUFFIX,FamilyDS.net
-  - DOMAIN-SUFFIX,FamilyDS.org
+  - DOMAIN-SUFFIX,dscloud.biz
+  - DOMAIN-SUFFIX,dscloud.me
+  - DOMAIN-SUFFIX,dscloud.mobi
+  - DOMAIN-SUFFIX,dsmynas.com
+  - DOMAIN-SUFFIX,dsmynas.net
+  - DOMAIN-SUFFIX,dsmynas.org
+  - DOMAIN-SUFFIX,diskstation.me
+  - DOMAIN-SUFFIX,familyds.com
+  - DOMAIN-SUFFIX,familyds.net
+  - DOMAIN-SUFFIX,familyds.org
   - DOMAIN-SUFFIX,adservice.google.com
   - DOMAIN-SUFFIX,c.pki.goog
   - DOMAIN-SUFFIX,cdn-china.ampproject.org
@@ -35,7 +35,7 @@ payload:
   - DOMAIN-SUFFIX,imasdk.googleapis.com
   - DOMAIN-SUFFIX,koodomobile.ca
   - DOMAIN-SUFFIX,koodomobile.com
-  - DOMAIN-SUFFIX,myDS.me
+  - DOMAIN-SUFFIX,myds.me
   - DOMAIN-SUFFIX,o.pki.goog
   - DOMAIN-SUFFIX,ocsp.pki.goog
   - DOMAIN-SUFFIX,ol.epicgames.com

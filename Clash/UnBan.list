@@ -45,15 +45,15 @@ DOMAIN-SUFFIX,koodomobile.ca
 
 # 群晖ddns
 DOMAIN-SUFFIX,synology.me
-DOMAIN-SUFFIX,DiskStation.me
+DOMAIN-SUFFIX,diskstation.me
 DOMAIN-SUFFIX,i234.me
-DOMAIN-SUFFIX,myDS.me
-DOMAIN-SUFFIX,DSCloud.biz
-DOMAIN-SUFFIX,DSCloud.me
-DOMAIN-SUFFIX,DSCloud.mobi
-DOMAIN-SUFFIX,DSmyNAS.com
-DOMAIN-SUFFIX,DSmyNAS.net
-DOMAIN-SUFFIX,DSmyNAS.org
-DOMAIN-SUFFIX,FamilyDS.com
-DOMAIN-SUFFIX,FamilyDS.net
-DOMAIN-SUFFIX,FamilyDS.org
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,dscloud.biz
+DOMAIN-SUFFIX,dscloud.me
+DOMAIN-SUFFIX,dscloud.mobi
+DOMAIN-SUFFIX,dsmynas.com
+DOMAIN-SUFFIX,dsmynas.net
+DOMAIN-SUFFIX,dsmynas.org
+DOMAIN-SUFFIX,familyds.com
+DOMAIN-SUFFIX,familyds.net
+DOMAIN-SUFFIX,familyds.org

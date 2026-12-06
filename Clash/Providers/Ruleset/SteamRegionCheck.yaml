@@ -1,6 +1,6 @@
 payload:
   # 内容：Steam判断所属区域的服务器列表
-  # 数量：16条
+  # 数量：17条
   # 直连以下域名，可以使Steam地区定位到中国，使用中国CDN，提高下载速度，但可能会影响跨区
   - DOMAIN,ext1-hkg1.steamserver.net
   - DOMAIN,ext2-hkg1.steamserver.net
