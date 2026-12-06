@@ -1,5 +1,5 @@
 # 内容：AI平台-国外
-# 数量：67条
+# 数量：75条
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,claude
@@ -21,6 +21,7 @@ DOMAIN,notebooklm.google.com
 DOMAIN,sydney.bing.com
 DOMAIN-SUFFIX,ai.azure.com
 DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,auth0.com
 DOMAIN-SUFFIX,bard.google.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -49,6 +50,7 @@ DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,jetbrains.ai
 DOMAIN-SUFFIX,lmarena.ai
+DOMAIN-SUFFIX,lumalabs.ai
 DOMAIN-SUFFIX,makersuite.google.com
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,mistral.ai
@@ -62,8 +64,14 @@ DOMAIN-SUFFIX,openrouter.ai
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,poe.com
 DOMAIN-SUFFIX,poecdn.net
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,runway.com
+DOMAIN-SUFFIX,runwayml.com
 DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,suno.ai
+DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,v0.app
 DOMAIN-SUFFIX,v0.dev
 DOMAIN-SUFFIX,windsurf.com
 DOMAIN-SUFFIX,x.ai

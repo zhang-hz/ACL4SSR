@@ -1,23 +1,30 @@
 payload:
   # 内容：Google
-  # 数量：25条
+  # 数量：32条
   - DOMAIN-KEYWORD,gmail
   - DOMAIN-KEYWORD,google
   - DOMAIN-SUFFIX,1e100.net
   - DOMAIN-SUFFIX,2mdn.net
   - DOMAIN-SUFFIX,app-measurement.net
   - DOMAIN-SUFFIX,c.gle
+  - DOMAIN-SUFFIX,cloudworkstations.dev
+  - DOMAIN-SUFFIX,crbug.com
+  - DOMAIN-SUFFIX,firebasedatabase.app
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,ggpht.com
   - DOMAIN-SUFFIX,goo.gl
+  - DOMAIN-SUFFIX,google.com
   - DOMAIN-SUFFIX,googleapis.cn
   - DOMAIN-SUFFIX,googleapis.com
+  - DOMAIN-SUFFIX,googlegroups.com
   - DOMAIN-SUFFIX,gstatic.cn
   - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,gvt0.com
   - DOMAIN-SUFFIX,gvt1.com
   - DOMAIN-SUFFIX,gvt2.com
   - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN-SUFFIX,looker.com
+  - DOMAIN-SUFFIX,pkg.dev
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube-nocookie.com
