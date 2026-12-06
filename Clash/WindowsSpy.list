@@ -1,2 +1,8 @@
 DOMAIN-SUFFIX,events.data.msn.cn
 DOMAIN-SUFFIX,events.data.microsoft.com
+DOMAIN-SUFFIX,browser.events.data.msn.com
+DOMAIN-SUFFIX,settings.data.microsoft.com
+DOMAIN-SUFFIX,settings-win.data.microsoft.com
+DOMAIN-SUFFIX,telemetry.microsoft.com
+DOMAIN-SUFFIX,vortex.data.microsoft.com
+DOMAIN-SUFFIX,vortex-win.data.microsoft.com

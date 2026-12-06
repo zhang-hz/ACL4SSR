@@ -1,5 +1,6 @@
 #内容：Nintendo
-#数量：15条
+#数量：21条
+DOMAIN-SUFFIX,amiibo.com
 DOMAIN-SUFFIX,nintendo-europe.com
 DOMAIN-SUFFIX,nintendo.be
 DOMAIN-SUFFIX,nintendo.co.jp
@@ -14,4 +15,9 @@ DOMAIN-SUFFIX,nintendo.it
 DOMAIN-SUFFIX,nintendo.jp
 DOMAIN-SUFFIX,nintendo.net
 DOMAIN-SUFFIX,nintendo.nl
+DOMAIN-SUFFIX,nintendonetwork.net
+DOMAIN-SUFFIX,nintendostore.com
+DOMAIN-SUFFIX,nintendoswitch.com
+DOMAIN-SUFFIX,nintendoswitch.net
 DOMAIN-SUFFIX,nintendowifi.net
+DOMAIN-SUFFIX,playnintendo.com

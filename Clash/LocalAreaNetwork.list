@@ -11,6 +11,10 @@ DOMAIN-SUFFIX,internal
 DOMAIN-SUFFIX,lan
 DOMAIN-SUFFIX,local
 DOMAIN-SUFFIX,localhost
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,localdomain
+DOMAIN-SUFFIX,plex.direct
+DOMAIN-SUFFIX,ts.net
 IP-CIDR,0.0.0.0/8,no-resolve
 IP-CIDR,10.0.0.0/8,no-resolve
 IP-CIDR,100.64.0.0/10,no-resolve
@@ -43,3 +47,5 @@ DOMAIN-SUFFIX,tendawifi.com
 DOMAIN-SUFFIX,zte.home
 DOMAIN-SUFFIX,tplogin.cn
 DOMAIN-SUFFIX,wifi.cmcc
+DOMAIN-SUFFIX,tplinkwifi.net
+DOMAIN,oasisauth.h3c.com

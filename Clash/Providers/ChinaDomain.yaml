@@ -105,6 +105,10 @@ payload:
   - DOMAIN-SUFFIX,ykimg.com
   - DOMAIN-SUFFIX,youku.com
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,alipan.com
+  - DOMAIN-SUFFIX,cainiao.com
+  - DOMAIN-SUFFIX,fliggy.com
+  - DOMAIN-SUFFIX,goofish.com
 
   # Baidu
   - DOMAIN-SUFFIX,baidu.com
@@ -184,6 +188,7 @@ payload:
   - DOMAIN-SUFFIX,zijieimg.com
   - DOMAIN-SUFFIX,zjbyte.com
   - DOMAIN-SUFFIX,zjcdn.com
+  - DOMAIN-SUFFIX,doubao.com
 
   # CCTV
   - DOMAIN-SUFFIX,cctv.com
@@ -243,6 +248,7 @@ payload:
   - DOMAIN-SUFFIX,hwccpc.com
   - DOMAIN-SUFFIX,vmall.com
   - DOMAIN-SUFFIX,vmallres.com
+  - DOMAIN-SUFFIX,harmonyos.com
 
   # Heytap
   - DOMAIN-SUFFIX,allawnfs.com
@@ -331,6 +337,8 @@ payload:
   - DOMAIN-SUFFIX,netease.com
   - DOMAIN-SUFFIX,ydstatic.com
   - DOMAIN-SUFFIX,youdao.com
+  - DOMAIN-SUFFIX,icourse163.org
+  - DOMAIN-SUFFIX,yeah.net
 
   # PPTV、PPLive
   - DOMAIN-SUFFIX,pplive.com
@@ -415,6 +423,7 @@ payload:
   - DOMAIN-SUFFIX,wechat.com
   - DOMAIN-SUFFIX,weixin.com
   - DOMAIN-SUFFIX,weiyun.com
+  - DOMAIN-SUFFIX,qqmusic.com
 
   # Vip 唯品会
   - DOMAIN-SUFFIX,appsimg.com
@@ -733,3 +742,6 @@ payload:
   - DOMAIN-SUFFIX,focuschina.com
   - DOMAIN-SUFFIX,vemic.com
   - DOMAIN-SUFFIX,trademessenger.com
+  - DOMAIN-SUFFIX,dewu.com
+  - DOMAIN-SUFFIX,ke.com
+  - DOMAIN-SUFFIX,unionpay.com
