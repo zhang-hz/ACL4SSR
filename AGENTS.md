@@ -8,7 +8,8 @@
 
 - 只追加，不重排、不批量去重、不格式化、不改编码与换行（当前 CRLF 文件：`Clash/Ruleset/Crypto.list`、`Clash/Ruleset/JetBrains.list`、`Clash/Ruleset/TencentLolm.list`；其余为 LF）。
 - 不重命名、不移动、不删除既有文件或分组。
-- 不修改 `scripts/`、`.github/`、`Clash/config/`、`Acl/`、`Tool/`。
+- 不修改 `scripts/`、`.github/`、`Acl/`、`Tool/`。
+- `Clash/config/` 下的个人 INI 只允许在用户明确要求时调整 `ruleset=`/`custom_proxy_group` 挂载，禁止重写整个配置。
 - 除本契约外不新增文件或目录。
 - 删除上游规则仅限证明其错误（无效域名、大小写无法命中、重复项），且必须在报告中逐条给出证据。
 - 一次改动只做一件事：只动与目标域名相关的行。
@@ -30,6 +31,7 @@
 | 微软 | `Clash/Bing.list`、`Clash/Microsoft.list`、`Clash/Office.list`、`Clash/OneDrive.list` |
 | 通讯 | `Clash/Telegram.list` |
 | 游戏 | `Clash/Ruleset/Steam.list`、`Clash/Ruleset/Nintendo.list`、`Clash/Xbox.list` |
+| GitHub | `Clash/Ruleset/Github.list`（GEOSITE 之外的本地兜底） |
 
 其余 `GEOSITE`/`GEOIP` 分组（openai、netflix、GOOGLE、GITHUB、CN、anycast*、datacenter* 等）来自 `zhang-hz/geoip` 仓库，不在本仓库维护。
 
@@ -49,6 +51,7 @@
 | `Clash/Ruleset/Steam.list` | `Clash/Providers/Ruleset/Steam.yaml` |
 | `Clash/Ruleset/SteamCN.list` | `Clash/Providers/Ruleset/SteamCN.yaml` |
 | `Clash/Ruleset/Nintendo.list` | `Clash/Providers/Ruleset/Nintendo.yaml` |
+| `Clash/Ruleset/Github.list` | `Clash/Providers/Ruleset/Github.yaml` |
 
 `Clash/ChatGPT.list`、`Clash/Bing.list`、`Clash/Microsoft.list`、`Clash/Office.list`、`Clash/OneDrive.list`、`Clash/Telegram.list`、`Clash/GoogleCN.list`、`Clash/UnBan.list`、`Clash/UnBanIP.list`、`Clash/DNS.list`、`Clash/WindowsSpy.list`、`Clash/Siliconeer.list` 没有手写镜像。
 
