@@ -32,6 +32,9 @@
 | 通讯 | `Clash/Telegram.list` |
 | 游戏 | `Clash/Ruleset/Steam.list`、`Clash/Ruleset/Nintendo.list`、`Clash/Xbox.list` |
 | GitHub | `Clash/Ruleset/Github.list`（GEOSITE 之外的本地兜底） |
+| GFWList 兜底 | `Clash/Ruleset/ProxyGFWlist.list`（CI 维护；`DIY` INI 末尾兜底，目标 `🐟 Default`） |
+
+> GFWList 有多个文件：只用 `Clash/Ruleset/ProxyGFWlist.list`（每日 CI 由 `scripts/gfwlist_parser.py` 生成，2026-12 起 4400+ 条）或同源的 `Clash/Providers/ProxyGFWlist.yaml`；顶层 `Clash/ProxyGFWlist.list` 是历史手工列表，不再更新，新配置不要引用。
 
 其余 `GEOSITE`/`GEOIP` 分组（openai、netflix、GOOGLE、GITHUB、CN、anycast*、datacenter* 等）来自 `zhang-hz/geoip` 仓库，不在本仓库维护。
 
@@ -64,6 +67,15 @@
 - `Clash/mrs/*.mrs`
 
 `Clash/UnBan.list`（顶层）是手写文件，不在生成范围内；只改它即可，不要为了"镜像一致"去改生成物。
+
+## 节点筛选
+
+地区组 `url-test` 正则的写法约定（`ACL4SSR_Online_Full_DIY.ini`）：
+
+- 中文用全称/城市名，避免单字歧义：`日` 会命中尼日利亚，`美` 会命中亚美尼亚/南美，`印度` 会命中印度尼西亚。
+- 国家码、ISO3、机场码用边界：`(^|[^A-Za-z])CODE([^A-Za-z]|$)`，避免 `US` 命中 RUSSIA/AUSTRALIA、`IN` 命中 CHINA/FINLAND、`AR` 命中 ARABIA/BULGARIA、`TR` 命中 AUSTRIA、`RU` 命中 PERU。
+- 英文国家/城市名用 `(?i:...)` 作用域，整条正则不加 `(?i)`（否则代码会大小写不敏感误伤）。
+- 改完用代表性节点名验证正例与反例（至少含 `尼日利亚`、`印度尼西亚`、`白俄罗斯`、`澳大利亚`、`沙特阿拉伯`、`亚美尼亚`、`尼日尔`）。
 
 ## 规则格式
 
