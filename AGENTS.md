@@ -32,7 +32,7 @@
 | 通讯 | `Clash/Telegram.list` |
 | 游戏 | `Clash/Ruleset/Steam.list`、`Clash/Ruleset/Nintendo.list`、`Clash/Xbox.list` |
 | GitHub | `Clash/Ruleset/Github.list`（GEOSITE 之外的本地兜底） |
-| GFWList 兜底 | `Clash/Ruleset/ProxyGFWlist.list`（CI 维护；`DIY` INI 在 GEOIP/DC 分组之后、FINAL 之前兜底，目标 `🐟 Default`） |
+| GFWList 兜底 | `Clash/Ruleset/ProxyGFWlist.list`（CI 维护；`DIY` INI 在 GEOIP/DC 分组之后、FINAL 之前兜底，目标独立分组 `🌐 GFWList`，与 `🐟 Default` 分离） |
 
 > GFWList 有多个文件：只用 `Clash/Ruleset/ProxyGFWlist.list`（每日 CI 由 `scripts/gfwlist_parser.py` 生成，2026-12 起 4400+ 条）或同源的 `Clash/Providers/ProxyGFWlist.yaml`；顶层 `Clash/ProxyGFWlist.list` 是历史手工列表，不再更新，新配置不要引用。
 
